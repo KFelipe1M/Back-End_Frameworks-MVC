@@ -79,6 +79,11 @@ body {
     background-color: var(--primary-hover);
 }
 
+.btn-admin {
+    color: var(--primary) !important;
+    font-weight: 600 !important;
+}
+
 .btn-logout {
     color: var(--danger) !important;
 }
