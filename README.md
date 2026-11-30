@@ -26,12 +26,31 @@ Back-End_Frameworks-MVC/
 │       └── style.css               # Estilização da interface
 ├── database/
 │   └── schema.sql                  # Script SQL para criação e carga inicial no MySQL Workbench
+├── scripts/
+│   ├── menu_flask.bat              # Menu interativo (duplo clique no Windows) para iniciar/parar o servidor
+│   └── gerenciar_projeto.ps1       # Automação de venv, .env, dependências e servidor Flask
 ├── .env.example                    # Modelo de configuração de ambiente
 ├── requirements.txt                # Dependências Python do projeto
 └── run.py                          # Entry point com criação de tabelas e seed inicial
 ```
 
 ## Como Executar Localmente
+
+### Modo Rápido no Windows (Recomendado — Menu Automático)
+
+Basta dar **duplo clique** em `scripts\menu_flask.bat` (ou rodar `.\scripts\menu_flask.bat` no terminal) e escolher a opção **`[1]`**.
+
+O menu faz tudo automaticamente com caminhos relativos (funciona em qualquer computador da equipe ou do laboratório):
+1. Verifica se o **Python 3** está instalado.
+2. Cria o arquivo `.env` a partir do `.env.example` (caso ainda não exista).
+3. Cria a `venv` e instala as dependências do `requirements.txt` **apenas se ainda não estiverem instaladas**.
+4. Inicia o servidor Flask em `http://127.0.0.1:5000` e abre a aplicação automaticamente no navegador.
+
+> **Pré-requisito único:** ter o **Python 3** instalado (marcando *"Add Python to PATH"* na instalação).
+
+---
+
+### Modo Manual (Windows, Linux ou macOS)
 
 ### 1. Clonar o repositório e acessar a pasta
 

@@ -79,3 +79,4 @@ $RECYCLE.BIN/
 *.bak
 *.orig
 *.rej
+*.pid
