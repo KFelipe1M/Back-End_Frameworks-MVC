@@ -2,7 +2,6 @@
 
 Projeto acadêmico de Back-End desenvolvido em **Python** com **Flask**, **Flask-SQLAlchemy** e persistência em banco de dados SQL, estruturado no padrão arquitetural **MVC (Model-View-Controller)**.
 
----
 ## 👨‍💻 Integrantes do Grupo
 
 | Nome | Matrícula |
