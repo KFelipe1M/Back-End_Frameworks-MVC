@@ -3,7 +3,19 @@
 Projeto acadêmico de Back-End desenvolvido em **Python** com **Flask**, **Flask-SQLAlchemy** e persistência em banco de dados SQL, estruturado no padrão arquitetural **MVC (Model-View-Controller)**.
 
 ---
+## 👨‍💻 Integrantes do Grupo
 
+| Nome | Matrícula |
+|---|---|
+| Kauã Filipe Moreno Marques | 01791750 |
+| Lucas Teobaldo Cruz | 01802436 |
+| Victor Ribeiro Barbosa de Menezes | 01791754 |
+| Pablo Henrique Ramos de Oliveira | 01837789 |
+| Henry Torres Batista | 01852068 |
+| Cezar Augusto Gondim Ferreira  | 01815891 |
+
+
+---
 ## Arquitetura e Estrutura do Projeto
 
 ```text
